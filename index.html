@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Abigail Larsson | Style</title>
+    <link rel="stylesheet" href="css/normalize.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <div>
+          <button
+            id="home-btn"
+            class="navbar-item button-logo"
+            data-category="promotions"
+          >
+            <img
+              class="brand-logo"
+              src="./img/row-logo-nobg.png"
+              alt="Abigail Larsson Logo"
+            />
+          </button>
+        </div>
+
+        <ul class="navbar-links">
+          <li>
+            <button
+              id="promotions-btn"
+              class="navbar-item nav-link"
+              data-category="promotions"
+            >
+              Promociones
+            </button>
+          </li>
+          <li>
+            <button
+              id="outfit-btn"
+              class="navbar-item nav-link"
+              data-category="outfit"
+            >
+              Outfit
+            </button>
+          </li>
+          <li>
+            <button
+              id="makeup-btn"
+              class="navbar-item nav-link"
+              data-category="makeup"
+            >
+              Makeup
+            </button>
+          </li>
+          <li>
+            <button
+              id="hair-btn"
+              class="navbar-item nav-link"
+              data-category="hair"
+            >
+              Hair
+            </button>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <div class="promotional-slot">
+        <p class="intro-promotion">
+          ¡Aprovecha nuestros
+          <span class="span-intro-promotion">descuentos!</span>
+        </p>
+        <p class="promotion">
+          <span class="until">hasta</span>
+          <br />
+          <span class="porcent">-30%</span>
+          <br />
+          <span class="aux-condition">En articulos seleccionados</span>
+        </p>
+      </div>
+
+      <p>
+        En Abigail Larsson celebramos la feminidad, el estilo y la autenticidad.
+        Cada prenda, look y detalle está seleccionado para ayudarte a expresar
+        quién eres con elegancia y confianza.
+      </p>
+
+      <div class="current-products">
+        <p>Explora nuestra selección exclusiva</p>
+
+        <div id="promotions-container" class="products-container-grid"></div>
+      </div>
+    </main>
+
+    <script src="./js/app.js"></script>
+  </body>
+</html>

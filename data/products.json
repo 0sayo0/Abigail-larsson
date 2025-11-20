@@ -1,0 +1,156 @@
+{
+  "products": {
+    "promotions": [
+      {
+        "name": "Urban Pink Elegance",
+        "description": "Un look moderno y femenino que combina un abrigo rosa pastel con un vestido negro minimalista. Ideal para un estilo urbano chic con un toque juguetón.",
+        "image": "https://i.postimg.cc/pXSdZFGt/outfit_1.webp",
+        "type": "outfit"
+      },
+      {
+        "name": "Black Statement Chic",
+        "description": "Vestido negro estilizado con detalles en encaje y sombrero elegante. Un look impactante, refinado y perfecto para destacar en cualquier entorno urbano.",
+        "image": "https://i.postimg.cc/GhfpQy7C/outfit_5.webp",
+        "type": "outfit"
+      },
+      {
+        "name": "White Classic Power",
+        "description": "Blusa blanca con detalles fluidos y pantalón beige que estiliza la figura. Un look elegante y moderno, perfecto para transmitir confianza y presencia.",
+        "image": "https://i.postimg.cc/qMF7L3bp/outfit_6.webp",
+        "type": "outfit"
+      },
+      {
+        "name": "Soft Shimmer Rose",
+        "description": "Sombras rosadas brillantes con labios coral suaves para un estilo femenino, luminoso y moderno. Perfecto para eventos diurnos o sesiones delicadas.",
+        "image": "https://i.postimg.cc/0QgMCHfD/makeup_3.webp",
+        "type": "makeup"
+      },
+      {
+        "name": "Fantasy Red Clown",
+        "description": "Maquillaje artístico con trazos rojos brillantes y ojos dorados intensos. Un estilo creativo y llamativo perfecto para sesiones temáticas o editoriales.",
+        "image": "https://i.postimg.cc/nz8j1wkK/makeup_6.webp",
+        "type": "makeup"
+      },
+      {
+        "name": "Warm Bronze Natural",
+        "description": "Acabado radiante con tonos bronce y labios cálidos. Un look natural pero sofisticado que resalta la piel y aporta luminosidad.",
+        "image": "https://i.postimg.cc/QtL9qnbQ/makeup_1.webp",
+        "type": "makeup"
+      },
+      {
+        "name": "Long Layers",
+        "description": "Corte largo con capas suaves que aportan movimiento natural y una caída elegante. Ideal para un look femenino, ligero y fácil de peinar.",
+        "image": "https://i.postimg.cc/HjGVDBNm/haircut_3.webp",
+        "type": "haircut"
+      },
+      {
+        "name": "Long Curly Layers",
+        "description": "Capas largas diseñadas para definir cada rizo, reducir el peso y dejar una silueta armoniosa. Perfecto para lucir rizos llenos de vida y movimiento.",
+        "image": "https://i.postimg.cc/RqrN5XYC/haircut_1.webp",
+        "type": "haircut"
+      },
+      {
+        "name": "Short Wavy Bob",
+        "description": "Bob corto con ondas suaves que aportan textura y volumen natural. Un estilo versátil y moderno que realza el rostro al instante.",
+        "image": "https://i.postimg.cc/VsJgwvht/haircut_2.webp",
+        "type": "hairstyle"
+      }
+    ],
+    "outfit": [
+      {
+        "name": "Urban Pink Elegance",
+        "description": "Un look moderno y femenino que combina un abrigo rosa pastel con un vestido negro minimalista. Ideal para un estilo urbano chic con un toque juguetón.",
+        "image": "https://i.postimg.cc/pXSdZFGt/outfit_1.webp",
+        "type": "outfit"
+      },
+      {
+        "name": "Lace & Denim Fresh",
+        "description": "Top de encaje negro con falda de mezclilla clara para un estilo fresco, equilibrado y sensual. Perfecto para un día al aire libre con un toque sofisticado.",
+        "image": "https://i.postimg.cc/dtf0ByHM/outfit_4.webp",
+        "type": "outfit"
+      },
+      {
+        "name": "Black Statement Chic",
+        "description": "Vestido negro estilizado con detalles en encaje y sombrero elegante. Un look impactante, refinado y perfecto para destacar en cualquier entorno urbano.",
+        "image": "https://i.postimg.cc/GhfpQy7C/outfit_5.webp",
+        "type": "outfit"
+      },
+      {
+        "name": "Edgy Garden Muse",
+        "description": "Una mezcla de chaqueta de cuero, mallas y falda midi que crea un estilo alternativo y artístico. Ideal para quienes buscan un look moderno con personalidad.",
+        "image": "https://i.postimg.cc/28t5wZcN/outfit_3.webp",
+        "type": "outfit"
+      },
+      {
+        "name": "Retro Street Style",
+        "description": "Conjunto de pana en tonos tierra, tenis chunky y pañuelo estampado para un look vintage moderno lleno de personalidad y comodidad.",
+        "image": "https://i.postimg.cc/jd1jX7gs/outfit_2.webp",
+        "type": "outfit"
+      },
+      {
+        "name": "White Classic Power",
+        "description": "Blusa blanca con detalles fluidos y pantalón beige que estiliza la figura. Un look elegante y moderno, perfecto para transmitir confianza y presencia.",
+        "image": "https://i.postimg.cc/qMF7L3bp/outfit_6.webp",
+        "type": "outfit"
+      }
+    ],
+    "makeup": [
+      {
+        "name": "Fantasy Red Clown",
+        "description": "Maquillaje artístico con trazos rojos brillantes y ojos dorados intensos. Un estilo creativo y llamativo perfecto para sesiones temáticas o editoriales.",
+        "image": "https://i.postimg.cc/nz8j1wkK/makeup_6.webp",
+        "type": "makeup"
+      },
+      {
+        "name": "Warm Bronze Natural",
+        "description": "Acabado radiante con tonos bronce y labios cálidos. Un look natural pero sofisticado que resalta la piel y aporta luminosidad.",
+        "image": "https://i.postimg.cc/QtL9qnbQ/makeup_1.webp",
+        "type": "makeup"
+      },
+      {
+        "name": "Soft Shimmer Rose",
+        "description": "Sombras rosadas brillantes con labios coral suaves para un estilo femenino, luminoso y moderno. Perfecto para eventos diurnos o sesiones delicadas.",
+        "image": "https://i.postimg.cc/0QgMCHfD/makeup_3.webp",
+        "type": "makeup"
+      }
+    ],
+    "hair": [
+      {
+        "name": "Long Layers",
+        "description": "Corte largo con capas suaves que aportan movimiento natural y una caída elegante. Ideal para un look femenino, ligero y fácil de peinar.",
+        "image": "https://i.postimg.cc/HjGVDBNm/haircut_3.webp",
+        "type": "haircut"
+      },
+      {
+        "name": "Pixie Cut",
+        "description": "Estilo corto, moderno y lleno de personalidad. Los laterales limpios y el volumen superior crean un look fresco, sofisticado y de bajo mantenimiento.",
+        "image": "https://i.postimg.cc/qgfzVjFk/haircut_6.webp",
+        "type": "haircut"
+      },
+      {
+        "name": "Long Curly Layers",
+        "description": "Capas largas diseñadas para definir cada rizo, reducir el peso y dejar una silueta armoniosa. Perfecto para lucir rizos llenos de vida y movimiento.",
+        "image": "https://i.postimg.cc/RqrN5XYC/haircut_1.webp",
+        "type": "haircut"
+      },
+      {
+        "name": "Short Wavy Bob",
+        "description": "Bob corto con ondas suaves que aportan textura y volumen natural. Un estilo versátil y moderno que realza el rostro al instante.",
+        "image": "https://i.postimg.cc/VsJgwvht/haircut_2.webp",
+        "type": "hairstyle"
+      },
+      {
+        "name": "French Twist (Gibson Roll)",
+        "description": "Recogido clásico y elegante que recoge el cabello hacia arriba en un rollo estilizado. Perfecto para eventos, logrando un look refinado y atemporal.",
+        "image": "https://i.postimg.cc/RqrN5XYz/haircut_5.webp",
+        "type": "hairstyle"
+      },
+      {
+        "name": "Curly Afro",
+        "description": "Rizos definidos, volumen espectacular y una silueta redondeada llena de fuerza. Un estilo natural que celebra la textura y personalidad del cabello.",
+        "image": "https://i.postimg.cc/w3K780rq/haircut_4.webp",
+        "type": "hairstyle"
+      }
+    ]
+  }
+}
